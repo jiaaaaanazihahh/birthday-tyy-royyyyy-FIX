@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#ffe5ef" />
+  <title>Happy Birthday, tyy royyyy! ♡</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+    :root{--pink:#f5a9c4;--deep:#bd547d;--ink:#61384a;--cream:#fff8fb;--pale:#ffe7f0}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:linear-gradient(135deg,#fff8fb,#ffe6f0 55%,#fff1f6);color:var(--ink);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+    button{font:inherit}
+    .hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:5}
+    .float-heart{position:absolute;bottom:-40px;color:#e98bad;opacity:.65;animation:floatUp linear forwards}
+    @keyframes floatUp{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+    .wrap{width:min(920px,92%);margin:auto}
+    header{text-align:center;padding:70px 0 38px}
+    .eyebrow{letter-spacing:3px;text-transform:uppercase;font-size:.72rem;color:#b86a88;font-weight:700}
+    h1,h2{font-family:'Playfair Display',serif}
+    h1{font-size:clamp(2.7rem,8vw,5.4rem);line-height:1.03;margin:15px 0;color:#b94f79}
+    .subtitle{max-width:560px;margin:0 auto 24px;line-height:1.8;color:#80586a}
+    .pill{display:inline-block;padding:9px 15px;border:1px solid #f3bfd1;border-radius:99px;background:#ffffffa8;font-size:.82rem}
+    .btn{border:0;border-radius:99px;padding:13px 22px;background:#c85f89;color:white;font-weight:700;cursor:pointer;box-shadow:0 8px 20px #c85f8930;transition:.2s}
+    .btn:hover{transform:translateY(-2px);background:#b84e78}
+    .btn.secondary{background:#fff;color:#b94f79;border:1px solid #efbfd0;box-shadow:none}
+    section{padding:35px 0}
+    .panel{background:#ffffffb8;border:1px solid #f5d2df;border-radius:28px;padding:clamp(22px,5vw,42px);box-shadow:0 16px 45px #a94b7020}
+    .section-title{text-align:center;margin:0 0 10px;font-size:clamp(1.8rem,5vw,2.6rem);color:#ad4d75}
+    .section-note{text-align:center;margin:0 auto 25px;max-width:560px;line-height:1.7;color:#8c6676}
+    .gift-area{text-align:center}
+    .gift{font-size:clamp(6rem,22vw,10rem);display:inline-block;cursor:pointer;filter:drop-shadow(0 12px 10px #d87c9b35);animation:bob 2s ease-in-out infinite;transition:.3s}
+    .gift:hover{transform:scale(1.08) rotate(-5deg)}
+    @keyframes bob{50%{translate:0 -9px}}
+    .gift.open{animation:pop .55s ease forwards}
+    @keyframes pop{50%{transform:scale(1.3) rotate(12deg)}100%{transform:scale(.2);opacity:0}}
+    #giftMessage{display:none;margin:18px auto 0;max-width:540px;line-height:1.8;background:#fff0f5;border-radius:20px;padding:18px}
+    .cake-wrap{display:flex;justify-content:center;padding:10px 0 4px}
+    .cake{position:relative;width:190px;height:145px}
+    .cake-top{position:absolute;top:28px;left:15px;width:160px;height:38px;background:#ffd7e5;border-radius:50%;border:3px solid #e99ab7;z-index:2}
+    .cake-body{position:absolute;top:45px;left:15px;width:160px;height:85px;background:linear-gradient(#f6a9c4,#e986aa);border-radius:0 0 18px 18px;border:3px solid #e99ab7}
+    .icing{position:absolute;top:45px;left:15px;width:160px;height:25px;background:#fff3f7;border-radius:0 0 50% 50%;z-index:3}
+    .candle{position:absolute;top:0;left:91px;width:10px;height:34px;background:repeating-linear-gradient(45deg,#fff 0 5px,#d9779c 5px 9px);border-radius:4px;z-index:4}
+    .flame{position:absolute;top:-20px;left:89px;width:14px;height:20px;background:#ffbd58;border-radius:50% 50% 45% 45%;box-shadow:0 0 20px #ffb64f;z-index:5;animation:flicker .5s infinite alternate}
+    @keyframes flicker{to{transform:scale(.8) rotate(8deg);opacity:.75}}
+    .flame.out{display:none}
+    .cake-actions{text-align:center;margin-top:8px}
+    .photos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .photo{aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:#f7dce8;border:6px solid white;box-shadow:0 7px 20px #9d56721a;padding:0;display:block}
+    .photo img{width:100%;height:100%;object-fit:cover;display:block}
+    .photo span{font-size:.9rem;line-height:1.5}
+    .letter{font-size:1.03rem;line-height:2;white-space:pre-line;color:#70485a}
+    .sign{font-family:'Playfair Display',serif;font-size:1.4rem;color:#b94f79;margin-top:20px}
+    .music{text-align:center;margin:12px 0 0}
+    footer{text-align:center;padding:35px 15px 55px;color:#9a7181;font-size:.82rem}
+    .confetti{position:fixed;top:-15px;width:9px;height:13px;z-index:10;pointer-events:none;animation:fall 3.5s linear forwards}
+    @keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:.2}}
+    .tiny{font-size:.8rem;color:#9a7181}
+    @media(max-width:650px){header{padding-top:52px}.photos{grid-template-columns:1fr 1fr}.panel{border-radius:22px}.letter{font-size:.96rem}}
+    @media(max-width:390px){.photos{gap:9px}.photo{border-width:4px}}
+  </style>
+</head>
+<body>
+  <div class="hearts" id="hearts"></div>
+  <header class="wrap">
+    <div class="eyebrow">a little something for you ♡</div>
+    <h1>Happy Birthday,<br>tyy royyyy!</h1>
+    <p class="subtitle">Hari ini harus ada sedikit perayaan buat manusia yang katanya makin dewasa ini. Semoga halaman kecil ini bikin kamu senyum! 🌷</p>
+    <span class="pill">made with love &amp; sedikit kebingungan ♡</span>
+    <div style="margin-top:25px"><a href="#surprise"><button class="btn">Mulai kejutan ✨</button></a></div>
+  </header>
+
+  <main class="wrap">
+    <section id="surprise">
+      <div class="panel gift-area">
+        <h2 class="section-title">Ada sesuatu buat kamu...</h2>
+        <p class="section-note">Coba klik kado di bawah ini. Tenang, bukan tagihan kok 😭</p>
+        <div class="gift" id="gift" role="button" tabindex="0" aria-label="Buka kado">🎁</div>
+        <div id="giftMessage">SURPRIIIISE! 🎉<br>Hadiah fisiknya belum ada, tapi doa baik dan ucapan random ini insyaAllah tersedia banyak. ♡</div>
+        <div class="tiny">Klik kotak kadonya yaa</div>
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2 class="section-title">Make a wish! 🎂</h2>
+        <p class="section-note">Ada satu lilin yang menunggu untuk ditiup. Klik tombolnya kalau sudah siap.</p>
+        <div class="cake-wrap">
+          <div class="cake" aria-label="Kue ulang tahun">
+            <div class="flame" id="flame"></div><div class="candle"></div>
+            <div class="cake-top"></div><div class="cake-body"></div><div class="icing"></div>
+          </div>
+        </div>
+        <div class="cake-actions"><button class="btn" id="blow">Tiup lilinnya! 💨</button><p class="tiny" id="wishText">Semoga harapan baikmu satu per satu menemukan jalannya.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2 class="section-title">Little memories 📸</h2>
+        <p class="section-note">Sedikit potongan momen buat dikenang. 📸</p>
+        <div class="photos">
+          <div class="photo"><img src="assets/foto1.webp" alt="Foto kenangan 1"></div>
+          <div class="photo"><img src="assets/foto2.webp" alt="Foto kenangan 2"></div>
+          <div class="photo"><img src="assets/foto3.webp" alt="Foto kenangan 3"></div>
+        </div>
+        
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2 class="section-title">A little letter for you 💌</h2>
+        <div class="letter">hbd yeee,, ih btw anda udah tua gasiii?? 23 ya??? parahhh balaki lah laii 😭
+
+btw main2 lagi ke padang plss. Ditunggu kedatangannya, jangan cuma jadi wacana yaa!!
+
+oiya doa sendiri ya, wyatb lah pokoknya, may Allah bless uuu. Semoga di umur yang baru ini banyak hal baik datang, urusan dimudahkan, hati selalu diberi tenang, sehat terus, dan semua yang sedang kamu usahakan bisa berbuah manis. Semoga selalu dikelilingi orang-orang baik dan punya banyak alasan buat bahagia.
+
+gaada hadiah soalnya lagi libur jadi gada pemasukan WKWKWK. Jadi untuk sekarang terimalah website sederhana ini sebagai hadiah digital 😭
+
+oiya ini sorry ya ga mewah, pusing soalnya kalo mewah2 tu. Tapi bikinnya tetap pakai niat baik, jadi jangan protes yaa!!
+
+Sekali lagi, happy birthdayyy! Have the loveliest year ahead. ♡</div>
+        <div class="sign">— dari temanmu ♡</div>
+        <div class="sign" style="font-family:'DM Sans',sans-serif;font-size:1rem;margin-top:10px">from; jiaaaa kece abisss otw jd AI engineering ♡</div>
+      </div>
+    </section>
+
+    <section>
+      <div class="panel music">
+        <h2 class="section-title">A little birthday tune 🎶</h2>
+        <p class="section-note">nih lagu cocok buat anda, walaupun ga sesuai sih, kan udah ga-young 😭🎧</p>
+        <audio id="bgMusic" controls preload="metadata" style="display:block;width:min(100%,420px);margin:14px auto;">
+          <source src="assets/music.mp3" type="audio/mpeg">
+        </audio>
+        <button class="btn secondary" id="musicBtn">Putar musik ♫</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>made especially for tyy royyyy · with pink confetti &amp; good wishes ♡</footer>
+
+  <script>
+    const gift = document.getElementById('gift');
+    const giftMessage = document.getElementById('giftMessage');
+    function openGift(){
+      if(gift.classList.contains('open')) return;
+      gift.classList.add('open');
+      setTimeout(()=>{gift.style.display='none';giftMessage.style.display='block';celebrate(90)},450);
+    }
+    gift.addEventListener('click',openGift);
+    gift.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openGift()}});
+
+    document.getElementById('blow').addEventListener('click',()=>{
+      document.getElementById('flame').classList.add('out');
+      document.getElementById('wishText').textContent='YAY! Lilinnya sudah padam. Semoga wish-mu di-aamiin-kan semesta. ♡';
+      celebrate(55);
+    });
+
+    function celebrate(amount=45){
+      const colors=['#f08db2','#ffd166','#cba6df','#f7b6c9','#ffffff'];
+      for(let i=0;i<amount;i++){
+        const c=document.createElement('i');c.className='confetti';
+        c.style.left=Math.random()*100+'vw';c.style.background=colors[Math.floor(Math.random()*colors.length)];
+        c.style.animationDuration=(2.5+Math.random()*2)+'s';c.style.animationDelay=Math.random()*.5+'s';
+        document.body.appendChild(c);setTimeout(()=>c.remove(),5000);
+      }
+    }
+    const hearts=document.getElementById('hearts');
+    function makeHeart(){
+      const h=document.createElement('span');h.className='float-heart';h.textContent=['♡','♥','✧'][Math.floor(Math.random()*3)];
+      h.style.left=Math.random()*100+'vw';h.style.fontSize=(14+Math.random()*22)+'px';
+      h.style.animationDuration=(7+Math.random()*6)+'s';hearts.appendChild(h);setTimeout(()=>h.remove(),14000);
+    }
+    setInterval(makeHeart,850);
+
+    const audio=document.getElementById('bgMusic'), musicBtn=document.getElementById('musicBtn');
+    musicBtn.addEventListener('click',async()=>{
+      if(audio.paused){
+        try{await audio.play();musicBtn.textContent='Jeda musik ♫'}
+        catch(e){musicBtn.textContent='Tambahkan assets/music.mp3 dulu';}
+      }else{audio.pause();musicBtn.textContent='Putar musik ♫'}
+    });
+
+  </script>
+</body>
+</html>
